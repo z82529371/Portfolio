@@ -44,11 +44,14 @@
 - **實作重點**：系統性收錄 2012 年迄今所有公開演出場次與曲目，設計「歌曲 ↔ 場次」雙向極速檢索互動介面，並部署於 **Cloudflare Workers** 提供高可用與低延遲瀏覽體驗。
 - **技術棧**：`React` `Next.js` `JavaScript (ES6+)` `CSS3 / RWD` `Cloudflare Workers`
 
-### 2. 只欠東風｜麻將主題線上平台
-`Aug 2024 – Sep 2024` ｜ **四人協作（負責前端核心與會員系統）** ｜ 🎬 **[YouTube 解說影片](https://www.youtube.com/watch?v=ShKpGRHOTjE&feature=youtu.be)**
+### 2. 只欠東風｜麻將主題線上平台（EastWind）
+`Aug 2024 – Sep 2024` ｜ **四人協作（負責首頁、主視覺、多元登入與會員中心全模組）** ｜ 🎬 **[YouTube 解說影片](https://www.youtube.com/watch?v=ShKpGRHOTjE&feature=youtu.be)** ｜ 📂 **[GitHub](https://github.com/z82529371/EastWind)**
 
-- **負責項目**：主導前端核心互動功能開發與會員系統設計實作，並參與團隊 Git 協作與 RESTful API 規格對接。
-- **技術棧**：`React` `Next.js` `JavaScript (ES6+)` `HTML5 / CSS3` `Bootstrap 5`
+- **主視覺與共用介面**：統籌網站色彩與字體規範、製作 Loading 動畫，並完成首頁動態呈現、Header / Footer 及全模組 RWD 切版與 Figma 設計。
+- **多元身分驗證**：實作帳號密碼登入、**Google / LINE 第三方登入**、註冊與忘記／重設密碼（含信箱驗證流程）。
+- **會員中心全功能**：開發個人資料檢視與修改（表單驗證、大頭貼、信用卡管理）、訂桌紀錄（多狀態篩選排序、取消訂桌郵件通知）、揪團紀錄、我的最愛與優惠券領取／新會員自動發放。
+- **後端 API 與資料庫**：負責對應模組之 RESTful API 路由設計、Node.js 資料串接與 MySQL 資料表設計。
+- **技術棧**：`React` `Next.js` `JavaScript (ES6+)` `HTML5 / CSS3` `Bootstrap 5` `Node.js` `MySQL`
 
 ---
 
