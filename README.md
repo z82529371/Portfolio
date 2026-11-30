@@ -3,7 +3,7 @@
 > 專注 **React / Next.js** 生態系的前端工程師｜曾任團隊唯一前端，獨立交付 **4 個企業級監控與備份平台（0→1）**。  
 > 擅長元件系統模組化、大量即時數據效能優化，以及 **Vitest / Playwright / MSW** 自動化測試導入。
 
-📍 **台灣屏東（接受遠端工作）** ｜ 🐙 **[GitHub](https://github.com/z82529371)** ｜ 📧 **[z82529371@gmail.com](mailto:z82529371@gmail.com)**
+📍 **台灣屏東（接受遠端工作）** ｜ 📧 **[z82529371@gmail.com](mailto:z82529371@gmail.com)**
 
 ---
 
