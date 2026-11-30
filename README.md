@@ -11,7 +11,7 @@
 
 - **0→1 獨立交付能力**：曾擔任團隊唯一前端工程師，獨立完成 4 個企業級平台架構設計、開發與上線。
 - **效能與品質兼顧**：實作虛擬列表（Virtualization）與狀態切分解決大量即時數據卡頓，並導入 Vitest / Playwright / MSW 自動化測試。
-- **100% AI 協作與規格驅動開發**：開發前透過領域詞彙表與架構決策紀錄（ADR）對齊前後端規格與 Edge Case，將防呆做在實作前。
+- **100% AI 協作開發工作流**：開發前先與團隊對齊前後端規格與 Edge Case，並透過自動化測試把關實作品質與維護性。
 - **產品與用戶思維**：經營 2,000+ 追蹤者情報社群，並從真實使用者痛點出發獨立開發雙向檢索資料庫應用。
 
 ---
@@ -24,7 +24,7 @@
 | **UI & Visualization** | `MUI` `MUI DataGrid` `Bootstrap 5` `ECharts` `Chart.js` `react-konva` `i18n` |
 | **State & Forms** | `React Query` `Zustand` `React Hook Form` `Zod` |
 | **API & Real-time** | `RESTful API` `GraphQL` `WebSocket` `Server-Sent Events (SSE)` |
-| **Testing & Workflow** | `Vitest` `Playwright` `MSW` `Storybook` `Git / GitHub` `Spec-Driven & 100% AI 協作` |
+| **Testing & Workflow** | `Vitest` `Playwright` `MSW` `Storybook` `Git / GitHub` `100% AI 協作` |
 | **Back-end & DB** | `Node.js` `Express.js` `MySQL` `PHP` `phpMyAdmin` |
 
 ---
