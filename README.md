@@ -37,12 +37,16 @@
 
 ## Featured Projects（精選專案）
 
-### 1. Official髭男dism Setlist 檔案庫｜雙向現場資料庫
-`Sep 2026 – Present` ｜ **獨立全端開發** ｜ 🔗 **[Live Demo](https://higedan-setlist.higedan-live.workers.dev/#/)**
+### 1. Official髭男dism LIVE ARCHIVE｜雙向現場演出檔案庫
+`Sep 2026 – Present` ｜ **獨立開發（Static-First PWA）** ｜ 🔗 **[Live Demo](https://higedan-setlist.higedan-live.workers.dev/#/)** ｜ 📂 **[GitHub](https://github.com/z82529371/higedan-setlist)**
 
-- **解決痛點**：過往演出歌單資料分散於各社群平台，歌迷難以依「單曲」或「場次」快速交叉查詢。
-- **實作重點**：系統性收錄 2012 年迄今所有公開演出場次與曲目，設計「歌曲 ↔ 場次」雙向極速檢索互動介面，並部署於 **Cloudflare Workers** 提供高可用與低延遲瀏覽體驗。
-- **技術棧**：`React` `Next.js` `JavaScript (ES6+)` `CSS3 / RWD` `Cloudflare Workers`
+![Official髭男dism LIVE ARCHIVE 首頁預覽](assets/higedan-live-archive.jpg)
+
+- **解決痛點**：過往演出歌單散落於社群貼文與零散筆記，樂迷難以交叉追查特定歌曲的歷年登場軌跡與巡演限定編曲差異。
+- **靜態優先與雙向檢索架構**：採用零後端純靜態架構與 **PWA 離線快取**，收錄 2012 年至今 **555 場公開演出、108 首原創曲目、315 處歷史場館**，支援**繁中／日／英／韓四語系跨語檢索**與「歌曲 ↔ 場次」即時互查。
+- **Setlist Diff 與編譯管線**：設計「共識模板＋場次差異（Diff）」演算法自動比對巡演定番與輪換曲目，透過結構化 JSON 與 `sync-data.mjs` 編譯前端靜態資料包。
+- **互動視覺與離線票夾**：實作日本 47 都道府縣與海外巡演動態地圖、出勤排行榜，以及純瀏覽器本地運算的個人巡演票夾（支援一鍵匯出 540px 紀念明信片 PNG）。
+- **技術棧**：`JavaScript (ES6+)` `PWA` `i18n (4 語系)` `Canvas / PNG 匯出` `Cloudflare Workers` `pnpm`
 
 ### 2. 只欠東風｜麻將主題線上平台（EastWind）
 `Aug 2024 – Sep 2024` ｜ **四人協作（負責首頁、主視覺、多元登入與會員中心全模組）** ｜ 🎬 **[YouTube 解說影片](https://www.youtube.com/watch?v=ShKpGRHOTjE&feature=youtu.be)** ｜ 📂 **[GitHub](https://github.com/z82529371/EastWind)**
