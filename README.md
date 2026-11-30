@@ -1,17 +1,17 @@
-# 顏柏羽 (Boyu Yan) — Frontend Engineer
+# 顏柏羽 — Frontend Engineer
 
 > 專注 **React / Next.js** 生態系的前端工程師｜曾任團隊唯一前端，獨立交付 **4 個企業級監控與備份平台（0→1）**。  
 > 擅長元件系統模組化、大量即時數據效能優化，以及 **Vitest / Playwright / MSW** 自動化測試導入。
 
-📍 **台灣（高雄｜接受遠端工作）** ｜ 🐙 **[GitHub](https://github.com/z82529371)** ｜ 📧 **[z82529371@gmail.com](mailto:z82529371@gmail.com)**
+📍 **台灣屏東（接受遠端工作）** ｜ 🐙 **[GitHub](https://github.com/z82529371)** ｜ 📧 **[z82529371@gmail.com](mailto:z82529371@gmail.com)**
 
 ---
 
 ## 核心亮點（At a Glance）
 
-- **0→1 獨立交付能力**：在雲沛科技擔任唯一前端工程師，獨立完成 4 個企業級平台架構設計、開發與上線。
+- **0→1 獨立交付能力**：曾擔任團隊唯一前端工程師，獨立完成 4 個企業級平台架構設計、開發與上線。
 - **效能與品質兼顧**：實作虛擬列表（Virtualization）與狀態切分解決大量即時數據卡頓，並導入 Vitest / Playwright / MSW 自動化測試。
-- **規格驅動與 AI 協作**：開發前透過領域詞彙表與架構決策紀錄（ADR）對齊前後端規格與 Edge Case，將防呆做在實作前。
+- **100% AI 協作與規格驅動開發**：開發前透過領域詞彙表與架構決策紀錄（ADR）對齊前後端規格與 Edge Case，將防呆做在實作前。
 - **產品與用戶思維**：經營 2,000+ 追蹤者情報社群，並從真實使用者痛點出發獨立開發雙向檢索資料庫應用。
 
 ---
@@ -60,7 +60,7 @@
 | **UI & Visualization** | MUI, MUI DataGrid, Bootstrap 5, ECharts, Chart.js, react-konva, i18n |
 | **State & Forms** | React Query, Zustand, React Hook Form, Zod |
 | **API & Real-time** | RESTful API, GraphQL, WebSocket, Server-Sent Events (SSE) |
-| **Testing & Workflow** | Vitest, Playwright, MSW, Storybook, Git / GitHub, Spec-Driven & AI 協作 |
+| **Testing & Workflow** | Vitest, Playwright, MSW, Storybook, Git / GitHub, Spec-Driven & 100% AI 協作 |
 | **Back-end & DB** | Node.js, Express.js, MySQL, PHP, phpMyAdmin |
 
 ---
